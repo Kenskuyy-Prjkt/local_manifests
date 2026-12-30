@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <!-- Miku UI Cinderella_v2 for munch -->
+
+    <!-- Remote -->
+    <remote name="Kenskuyy-Prjkt" fetch="https://github.com/Kenskuyy-Prjkt/" />
+    <remote name="pos-ext" fetch="https://github.com/PixelOS-External/" />
+
+    <!-- Device Tree -->
+    <project path="device/xiaomi/munch" name="android_device_xiaomi_munch" remote="Kenskuyy-Prjkt" revision="17.2-miku" />
+    <project path="device/lineage/sepolicy" name="android_device_lineage_sepolicy" remote="lineage" revision="lineage-24.0" />
+
+    <!-- Kernel -->
+    <project path="kernel/xiaomi/munch" name="android_kernel_xiaomi_munch" remote="Kenskuyy-Prjkt" revision="lineage-24.2" clone-depth="1" />
+
+    <!-- Vendor -->
+    <project path="vendor/xiaomi/munch" name="android_vendor_xiaomi_munch" remote="Kenskuyy-Prjkt" revision="17.2-pos" clone-depth="1" />
+    <project path="vendor/xiaomi/munch-firmware" name="android_vendor_xiaomi_munch-firmware" remote="Kenskuyy-Prjkt" revision="17" clone-depth="1" />
+    <project path="vendor/xiaomi/miuicamera" name="android_vendor_xiaomi_miuicamera" remote="Kenskuyy-Prjkt" revision="17" clone-depth="1" />
+    <project path="vendor/dolby" name="android_vendor_dolby" remote="Kenskuyy-Prjkt" revision="main" />
+
+    <!-- Hardware -->
+    <project path="hardware/xiaomi" name="hardware_xiaomi" remote="Kenskuyy-Prjkt" revision="17.2" />
+    <project path="hardware/qcom-caf/sm8250/audio" name="android_hardware_qcom_audio" remote="pos-ext" revision="seventeen-qpr2-caf-sm8250" />
+    <project path="hardware/qcom-caf/sm8250/display" name="android_hardware_qcom_display" remote="pos-ext" revision="seventeen-qpr2-caf-sm8250" />
+    <project path="hardware/qcom-caf/sm8250/media" name="android_hardware_qcom_media" remote="pos-ext" revision="seventeen-qpr2-caf-sm8250" />
+
+    <!-- Platform, patched for munch -->
+    <remove-project name="platform_frameworks_base" />
+    <remove-project name="platform_frameworks_native" />
+    <remove-project name="platform_hardware_interfaces" />
+    <remove-project name="platform_system_memory_libdmabufheap" />
+    <remove-project name="platform/system/media" />
+    <project path="frameworks/base" name="platform_frameworks_base" remote="Kenskuyy-Prjkt" revision="17.2-miku" />
+    <project path="frameworks/native" name="platform_frameworks_native" remote="Kenskuyy-Prjkt" revision="17.2-miku" />
+    <project path="hardware/interfaces" name="platform_hardware_interfaces" remote="Kenskuyy-Prjkt" revision="17.2-miku" />
+    <project path="system/media" name="android_system_media" remote="Kenskuyy-Prjkt" revision="17.2-miku" />
+    <project path="system/memory/libdmabufheap" name="platform_system_memory_libdmabufheap" remote="Kenskuyy-Prjkt" revision="17.2-miku" />
+</manifest>
